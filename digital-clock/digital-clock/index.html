@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Digital Clock</title>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@300;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="clock-wrapper">
+    <div class="clock-label">System Time</div>
+
+    <div class="clock-panel">
+      <div class="time-row">
+        <div class="digit-group">
+          <span class="digit" id="h1">0</span>
+          <span class="digit" id="h2">0</span>
+        </div>
+        <span class="colon">:</span>
+        <div class="digit-group">
+          <span class="digit" id="m1">0</span>
+          <span class="digit" id="m2">0</span>
+        </div>
+      </div>
+
+      <div class="seconds-row">
+        <div>
+          <div class="seconds-display"><span id="s1">0</span><span id="s2">0</span></div>
+          <div class="seconds-label">Seconds</div>
+        </div>
+        <div class="date-row" id="date-display">---</div>
+      </div>
+
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
